@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>object in JavaScript</title>
+        <style>
+            .object{
+                text-align: center;
+                text-transform: capitalize;
+                border: 50px double green;
+                position: relative;
+                border-radius: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="object">
+        <p><b><h1><span style="color: purple;">
+            Level 1: Understanding Objects (The Basics) <br>
+Instructions: <br>
+Read each question carefully and write a short JavaScript code example for each. <br>
+        </span></h1></b></p>
+        <p>
+            Q1. What is an object in JavaScript? <br>
+Write your own definition in your words and give one simple code example. <br> <br>
+Q2. How do you create an object in JavaScript?  <br>
+Write two ways to create an object: using object literal {} and using the new Object()
+method. <br><br>
+Q3. What are object properties? <br>
+Create an object with at least three properties (like name, age, and country). <br><br>
+Q4. How can you access object properties? <br>
+Show examples of dot notation and bracket notation.  <br><br>
+Q5. How can you change or update a property value in an object? <br>
+Write a code example that changes one of the properties. <br><br>
+Q6. How can you add a new property to an existing object?<br>
+Write a short example where you add one more key and value to an existing object. <br><br>
+Q7. How can you delete a property from an object? <br>
+Use the delete keyword and demonstrate how it works. <br><br>
+        </p>
+        <p><b><u><i>answer</i></u></b></p>
+        <p><b>An object in JavaScript is a collection of key-value pairs where each key (called a property) is a string, <br>
+             and each value can be any data type (like a string, number, array, or even another object). <br>
+             Objects are used to store and organize data.</b></p>
+        <p>
+            Q1.let car = { <br>
+  brand: "Toyota", <br>
+  model: "Corolla", <br>
+  year: 2020  
+}; <br>
+
+        </p>
+        <p>
+            Q2.let person = { <br>
+  name: "Alice", <br>
+  age: 25 
+}; <br>
+
+        </p>
+        <p>
+            Q3.let student = { <br>
+  name: "John", <br>
+  age: 20, <br>
+  country: "USA"
+}; <br>
+
+        </p>
+        <p><b>You can access object properties in two ways: <br>
+
+1. Dot notation:</b></p>
+        <p>
+            Q4.
+            <p>
+                console.log(student.name); // Output: John
+            </p>
+            <p><b>2. Bracket notation:</b></p> 
+            <p>console.log(student["age"]); // Output: 20
+</p>
+        </p>
+        <p>
+            Q5.student.age = 21; // Updates the age <br>
+console.log(student.age); // Output: 21 <br>
+
+        </p>
+        <p>
+            Q6.student.grade = "A"; // Adds a new property 'grade' <br>
+console.log(student.grade); // Output: A <br>
+
+        </p>
+        <p>
+            Q7.delete student.country; // Deletes the 'country' property <br>
+console.log(student.country); // Output: undefined <br>
+
+        </p>
+        <p><h1><b><i><span style="color: purple;">
+            Level 2: Working with Object Methods <br>
+Instructions: <br>
+Write your answers and include a working code example for each question. <br>
+        </span></i></b></h1></p>
+        <p>
+            Q8. What is a method in a JavaScript object? <br>
+Create an object with one method that prints a message or returns a value. <br><br>
+Q9. How can you use this inside an object method? <br>
+Write a code example that shows how this refers to the current object. <br><br>
+
+Q10. How can you loop through all properties of an object? <br>
+Use the for...in loop to display all keys and values. <br><br>
+Q11. How can you check if a property exists in an object? <br>
+Use the in keyword or .hasOwnProperty() and demonstrate both. <br><br>
+Q12. How can you get all keys and values from an object? <br>
+Use Object.keys() and Object.values() and print the results. <br><br>
+Q13. How can you get both keys and values together from an object? <br>
+Use Object.entries() and loop through them. <br><br>
+        </p>
+        <p><b><i><u>answer</u></i></b></p>
+        <p><b>A method is a function that is stored as a property in an object. <br>
+             It performs an action using the data in the object.</b></p>
+        <p>Q8.
+let user = { <br>
+  name: "Sam", <br>
+  greet: function() { <br>
+    console.log("Hello! My name is " + this.name);
+  }
+}; <br>
+
+user.greet(); // Output: Hello! My name is Sam <br>
+
+        </p>
+        <p><b>The this keyword refers to the current object where the method is defined. <br>
+
+Example:</b></p>
+        <p>
+            Q9.let car = { <br>
+  brand: "Honda", <br>
+  showBrand: function() { <br>
+    console.log("Brand is: " + this.brand);
+  }
+}; <br>
+
+car.showBrand(); // Output: Brand is: Honda <br>
+
+        </p>
+        <p><b>Use the for...in loop to loop through all keys (properties) of an object. <br>
+
+Example:</b></p>
+        <p>
+            Q10.
+            let person = { <br>
+  name: "Alice", <br>
+  age: 30, <br>
+  country: "Canada"
+}; <br>
+
+for (let key in person) { <br>
+  console.log(key + ": " + person[key]);
+} <br>
+
+// Output:
+// name: Alice
+// age: 30
+// country: Canada
+
+        </p>
+        <p>Q11</p>
+        <p><b>1. Using in keyword:</b></p>
+        <p>
+            console.log("age" in person); // true
+
+        </p>
+        <p><b>2. Using .hasOwnProperty():</b></p>
+        <p>console.log(person.hasOwnProperty("country")); // true
+</p>
+        <p>
+            Q12. <br>
+            console.log(Object.keys(person));   // ["name", "age", "country"] <br>
+console.log(Object.values(person)); // ["Alice", 30, "Canada"] <br>
+
+        </p>
+        <p>Use Object.entries() to get an array of [key, value] pairs.</p>
+        <p>
+            Q13. 
+            let entries = Object.entries(person); <br>
+
+for (let [key, value] of entries) { <br>
+  console.log(key + ": " + value); 
+} <br>
+
+// Output:
+// name: Alice
+// age: 30
+// country: Canada
+
+        </p>
+        <p><b><i><h1><span style="color: purple;">
+            Level 3: Object Operations and Manipulation <br>
+Instructions: <br>
+Write one working code example for each question. <br>
+        </span></h1></i></b></p>
+        <p>
+            Q14. How can you copy an object without changing the original one? <br>
+Use Object.assign() and the spread operator { ...obj }. <br><br>
+Q15. How can you merge two or more objects together? <br>
+Use Object.assign() or the spread operator and show examples. <br><br>
+Q16. How can you freeze an object to prevent changes? <br>
+Use Object.freeze() and demonstrate how it stops modifications. <br><br>
+Q17. How can you seal an object? <br>
+Use Object.seal() and explain the difference between sealing and freezing. <br><br>
+Q18. How can you find the number of properties in an object? <br>
+Use Object.keys().length to count properties. <br><br>
+Q19. How can you convert an object into an array? <br>
+Use Object.entries() and explain the result. <br><br>
+Q20. How can you convert an array of pairs back into an object? <br>
+Use Object.fromEntries() and show an example. <br>
+        </p>
+        <p><b><i><u>answer</u></i></b></p>
+        <p>Q14</p>
+        <p><b>Using Object.assign():</b></p>
+        <p>let original = { name: "John", age: 25 }; <br>
+let copy1 = Object.assign({}, original); <br>
+
+copy1.name = "Mike"; <br>
+console.log(original.name); // John (unchanged) <br>
+</p>
+        <p>
+        <b>Using the spread operator { ...obj }:</b>
+        </p>
+        <p>let copy2 = { ...original }; <br>
+copy2.age = 30; <br>
+console.log(original.age); // 25 (unchanged) <br>
+</p>
+        <p>
+            Q15.
+        </p>
+        <p><b>Using Object.assign()</b></p>
+        <p>let obj1 = { a: 1 }; <br>
+let obj2 = { b: 2 }; <br>
+let merged1 = Object.assign({}, obj1, obj2); <br>
+console.log(merged1); // { a: 1, b: 2 } <br>
+</p>
+<p><b>Using the spread operator:</b></p>
+<p>let merged2 = { ...obj1, ...obj2 }; <br>
+console.log(merged2); // { a: 1, b: 2 } <br>
+</p>
+        <p>
+            Q16.
+        </p>
+        <p><b>Use Object.freeze() to make an object immutable (no adding, deleting, or updating properties).</b></p>
+        <p>let user = { name: "Sara" }; <br>
+Object.freeze(user); <br>
+user.name = "Lily";   // Won't work <br>
+user.age = 30;        // Won’t be added <br>
+delete user.name;     // Won’t be deleted <br>
+console.log(user); // { name: "Sara" } <br>
+</p>
+        <p>
+            Q17.
+        </p>
+        <p><b>Use Object.seal() to prevent adding or deleting properties, but you can still update existing one</b></p>
+        <p>let book = { title: "JavaScript Basics" }; <br>
+Object.seal(book); <br>
+book.title = "Advanced JS"; <br>
+book.author = "John";  <br>
+delete book.title;   <br>
+console.log(book); // { title: "Advanced JS" } <br>
+</p>
+        <p>
+            Q18.
+            let car = { brand: "Ford", year: 2021, color: "red" }; <br>
+let count = Object.keys(car).length; <br>
+console.log(count); // 3 <br>
+        </p>
+        <p>
+            Q19.
+        </p>
+        <p><b>Use Object.entries() – it converts an object into an array of [key, value] pairs.</b></p>
+        <p>let person = { name: "Anna", age: 22 }; <br>
+let arr = Object.entries(person); <br>
+console.log(arr);  <br>
+// [ ["name", "Anna"], ["age", 22] ] 
+</p>
+        <p>
+            Q20.
+        </p>
+        <p><b>Use Object.fromEntries():</b></p>
+        <p>let arrPairs = [["name", "Anna"], ["age", 22]]; <br>
+let obj = Object.fromEntries(arrPairs); <br>
+console.log(obj);  <br>
+// { name: "Anna", age: 22 }
+</p>
+        </div>
+    </body>
+</html>
